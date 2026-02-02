@@ -1,4 +1,4 @@
-# Cypress E2E Tests – SauceDemo
+# Cypress E2E Tests - SauceDemo
 
 ## Project description
 End-to-end automated tests for an e-commerce demo application (SauceDemo).
